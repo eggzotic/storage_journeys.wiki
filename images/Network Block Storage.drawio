@@ -1,0 +1,100 @@
+<mxfile host="Electron" modified="2024-03-12T23:14:37.758Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.0.4 Chrome/120.0.6099.109 Electron/28.1.0 Safari/537.36" etag="mJ7eSV5xZmTQynBPGVaY" version="24.0.4" type="device">
+  <diagram id="yw8iTKKa5G3TXxRR13Kw" name="Page-1">
+    <mxGraphModel dx="1114" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UIRk_de1tXphgIj1_9fe-16" value="Storage Controller (Target)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=bottom;fontSize=18;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="200" y="840" width="480" height="670" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-23" value="&amp;nbsp; &amp;nbsp; Open Standards Based" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=bottom;fontSize=14;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;" parent="1" vertex="1">
+          <mxGeometry x="225" y="870" width="430" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-22" value="Vendor Specific&lt;br&gt;(e.g. proprietary)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=bottom;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="225" y="1080" width="430" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-17" value="&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&amp;nbsp; Storage Network Fabric&lt;br&gt;&amp;nbsp; (e.g. IB, Ethernet, FC)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;fontSize=14;fillColor=#FFCC99;strokeColor=#6c8ebf;align=left;gradientColor=#FF9933;" parent="1" vertex="1">
+          <mxGeometry x="240" y="680" width="400" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-1" value="Linux Host (Initiator)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontSize=17;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="200" y="80" width="480" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-2" value="&lt;br&gt;User Space" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fontSize=14;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;" parent="1" vertex="1">
+          <mxGeometry x="240" y="120" width="400" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-3" value="Kernel&lt;br&gt;Space" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;labelPosition=center;verticalLabelPosition=middle;align=right;fontSize=14;fillColor=#f8cecc;strokeColor=#b85450;gradientColor=#ea6b66;" parent="1" vertex="1">
+          <mxGeometry x="240" y="280" width="400" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-5" value="Application(s)&lt;br&gt;(e.g. IO generator or customer application)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#dae8fc;gradientColor=#7ea6e0;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="280" y="180" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-6" value="Filesystem&lt;br style=&quot;font-size: 14px;&quot;&gt;(e.g. ext4, xfs)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#fff2cc;gradientColor=#ffd966;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="280" y="320" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-7" value="FS Cache / Buffers" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#ffcd28;gradientColor=#ffa500;strokeColor=#d79b00;" parent="1" vertex="1">
+          <mxGeometry x="280" y="420" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-8" value="Block Device&lt;br&gt;(e.g. /dev/sda)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;" parent="1" vertex="1">
+          <mxGeometry x="280" y="540" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-9" value="Disk Hardware&lt;br style=&quot;font-size: 14px;&quot;&gt;(e.g. JBOD(s))" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#99FF99;gradientColor=#006600;strokeColor=#996185;fontColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="240" y="1350" width="400" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-10" value="IO Libraries and&lt;br&gt;System calls&lt;br&gt;&amp;nbsp;" style="html=1;shadow=0;dashed=0;align=left;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;fontSize=14;labelPosition=right;verticalLabelPosition=middle;fontStyle=2;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="1" vertex="1">
+          <mxGeometry x="405" y="240" width="70" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-12" value="Direct IO&lt;br&gt;&amp;nbsp;" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;fontSize=14;labelPosition=center;verticalLabelPosition=middle;fontStyle=2;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="1" vertex="1">
+          <mxGeometry x="475" y="380" width="70" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-13" value="Buffered IO&lt;br&gt;&amp;nbsp;" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=31;direction=south;notch=0;fontSize=14;labelPosition=center;verticalLabelPosition=middle;fontStyle=2;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="1" vertex="1">
+          <mxGeometry x="340" y="380" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-14" value="FS Flush&lt;br&gt;&amp;nbsp;" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=31;direction=south;notch=0;fontSize=14;labelPosition=center;verticalLabelPosition=middle;fontStyle=2;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="1" vertex="1">
+          <mxGeometry x="340" y="500" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-15" value="Network Block Storage Stack" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=20;" parent="1" vertex="1">
+          <mxGeometry x="295" y="40" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-18" value="Volume&lt;br&gt;(e.g. LVM, raid-z)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#e6d0de;gradientColor=#d5739d;strokeColor=#996185;" parent="1" vertex="1">
+          <mxGeometry x="280" y="1110" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-19" value="Storage Target Portal&lt;br&gt;(e.g. LIO, scst, nvmet, ...)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#FF99CC;gradientColor=#FF3399;strokeColor=#6c8ebf;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="240" y="900" width="400" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="UIRk_de1tXphgIj1_9fe-11" value="Block Storage Protocol&lt;br&gt;(e.g. iSCSI, FCP, NVMe-oF)" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;fontSize=14;labelPosition=center;verticalLabelPosition=middle;fontStyle=2;fillColor=#b0e3e6;strokeColor=#0e8088;fontColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="405" y="600" width="70" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ckQP9aiTS_stLFHiN2J2-1" value="Network Block Device&lt;br&gt;(e.g. LUN, namespace)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#00994D;gradientColor=#003300;strokeColor=#d6b656;fontColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="275" y="950" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ckQP9aiTS_stLFHiN2J2-3" value="Local Block Protocol" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;fontSize=14;labelPosition=right;verticalLabelPosition=middle;fontStyle=2;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="1" vertex="1">
+          <mxGeometry x="405" y="1010" width="70" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ckQP9aiTS_stLFHiN2J2-5" value="(Optional) Storage Pool&lt;br&gt;(e.g. Erasure-Coding, zpool, RAID, ...)" style="rounded=1;whiteSpace=wrap;html=1;fontSize=14;fillColor=#d5e8d4;gradientColor=#97d077;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="240" y="1230" width="400" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ckQP9aiTS_stLFHiN2J2-7" value="&lt;br&gt;Data" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=31;direction=south;notch=0;fontSize=14;labelPosition=center;verticalLabelPosition=middle;fontStyle=2;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="1" vertex="1">
+          <mxGeometry x="420" y="1170" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ckQP9aiTS_stLFHiN2J2-8" value="&lt;br&gt;Data-at-rest + parity" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=31;direction=south;notch=0;fontSize=14;labelPosition=center;verticalLabelPosition=middle;fontStyle=2;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="1" vertex="1">
+          <mxGeometry x="420" y="1290" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="-2dl153ZKF-pKU7a8F93-1" value="Linux Initiator Host" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fillColor=#99FFFF;gradientColor=#66B2FF;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="830" y="305" width="150" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="-2dl153ZKF-pKU7a8F93-2" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=16;exitX=0.913;exitY=0.007;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.953;entryY=0.007;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="UIRk_de1tXphgIj1_9fe-1" target="-2dl153ZKF-pKU7a8F93-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="820" y="230" as="sourcePoint" />
+            <mxPoint x="960" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-2dl153ZKF-pKU7a8F93-3" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=16;entryX=0.933;entryY=0.967;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.948;exitY=0.973;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="UIRk_de1tXphgIj1_9fe-1" target="-2dl153ZKF-pKU7a8F93-1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="680" as="sourcePoint" />
+            <mxPoint x="1070.7099999999998" y="684.8" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

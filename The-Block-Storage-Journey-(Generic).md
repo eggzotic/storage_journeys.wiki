@@ -4,7 +4,7 @@
 
 # Introduction
 
-Come with me on this rollicking roller-coaster journey through time & tech chronicling the evolution of block-storage.
+Come with me on this journey through time & tech chronicling the evolution of block-storage.
 
 Visually, we’ll focus on the “Storage stack” which refers to the layers required to facilitate fully functioning host(s), running applications (or IO generators in lieu-of) that perform data IO - specifically through filesystems atop block storage. i.e. from Application to data-at-rest on storage hardware.
 
@@ -50,4 +50,5 @@ Extracting the block storage hardware away from the end-user application host, t
 
 * The filesystem layer is still owned by the initiator host. Only block-storage requests go out across the network
 
+![image](images/Network%20Block%20Storage.drawio.png)
 
