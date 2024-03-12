@@ -1,4 +1,4 @@
-# Storage Journeys
+# The Journey Begins
 
 Data-Storage is a broad topic and providers there-of may come in several forms. For an understanding of the variants, take these “storage journeys”. They’re a bit cumulative - start at the beginning as each chapter builds/expands-on, or refers back to, concepts in the earlier ones.
 
