@@ -8,7 +8,7 @@ Visually, we’ll focus on the “Storage stack” which refers to the layers re
 
 * each section attempts to build on the previous sections as an evolutionary step.
 
-> * however there are also revolutionary steps when you look closely - e.g. the introduction of Vendor-specific technology into the Storage target - and then the extension of that into more areas of value-add.
+    * however there are also revolutionary steps when you look closely - e.g. the introduction of Vendor-specific technology into the Storage target - and then the extension of that into more areas of value-add.
 
 * They are all deliberately generic, product-agnostic and yet often mentioning examples or indications of common components that are used to implement the various layers or communication between them.
 
@@ -27,4 +27,23 @@ _In the beginning_* there was local, in-host, block storage only. Every computer
 # Network Block Storage
 
 As data-centers became packed with servers, with sometimes modest or uneven utilisation of the hardware resources - including the internal block-storage within each host - the opportunity to achieve increased efficiency through centralisation was recognised. And so the ancestor of our hero arrives: **Networked storage was born** - including Networked Block Storage.
+
+Extracting the block storage hardware away from the end-user application host, to a storage target, is depicted below. Note:
+
+* In the Storage Controller Target section - the distinction between:
+
+    * the outward-facing (upper layer) Open Standards Based front-end.
+
+    * and the vendor-specific (lower layer) implementation of the backend.
+
+        * This is an area where each Storage Vendor has the opportunity to use their own Intellectual Property (IP) to positively differentiate their product.
+
+        * This is typically where some form of data-redundancy is implemented to protect the customer’s data from individual disk-failure. For decades this has often been achieved by varying forms of RAID, although can be as simple as disk-mirroring or disk-block-mirroring.
+
+* Storage Target management interfaces have been deliberately ignored - this is focusing on the datapath only
+
+* multipathing and HA are not yet included/addressed.
+
+* The filesystem layer is still owned by the initiator host. Only block-storage requests go out across the network
+
 
