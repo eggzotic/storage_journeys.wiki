@@ -1,3 +1,7 @@
+- [Introduction](#introduction)
+- [Local Block Storage](#local-block-storage)
+- [Network Block Storage](#network-block-storage)
+
 # Introduction
 
 Come with me on this rollicking roller-coaster journey through time & tech chronicling the evolution of block-storage.
