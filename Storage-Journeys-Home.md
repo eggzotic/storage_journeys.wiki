@@ -4,7 +4,7 @@ Data-Storage is a broad topic and providers there-of may come in several forms. 
 
 A place for briefly(!?) describing typical scenarios, tools, and where they fit.
 
-* [The Block Storage Journey](The-Block-Storage-Journey-(Generic).md#introduction)
+* [The Block Storage Journey](The-Block-Storage-Journey-(Generic).md)
 
 Upcoming episodes
 
