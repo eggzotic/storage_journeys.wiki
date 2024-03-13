@@ -5,6 +5,7 @@
 - [High Availability Network Block Storage](#high-availability-network-block-storage)
 - [Multi Fabric HA Network Block Storage](#multi-fabric-ha-network-block-storage)
 - [Multi-pathed Block Storage](#multi-pathed-block-storage)
+- [Shared Block Devices - Clustered Filesystems](#shared-block-devices---clustered-filesystems)
 
 # Introduction
 
@@ -135,3 +136,23 @@ The hosts therefore need to have support in their Operating System (OS) to under
 This functionality adds no new hardware to the diagram above, but it is instead achieved with new layers being added at the lowest level of the Linux Initiator host - so we’ll revisit the expanded form of that diagram and add the layers there:
 
 ![image](images/Initiator%20Multipathed%20Block%20Storage.drawio.png)
+
+# Shared Block Devices - Clustered Filesystems
+
+Our journey so far has covered the evolution of primary block-storage from local-to/inside each host to a centralised network-accessible resource in the HA Storage Array. And so far it has been assumed/depicted that *each host has exclusive access* to the network block devices presented to it. This is the most common use-case for block storage protocols.
+
+However, through extensions/revisions to these protocols (especially SCSI and it’s network-enabled derivatives) the possibility exists for the Storage Array to arbitrate so that multiple hosts can share access to network block devices. Locking mechanisms (e.g. SCSI reservations) provide “safe”/coordinated block-device-layer concurrent access. Additionally, since most end-user applications consume block-storage indirectly via filesystems, the concept of **Clustered Filesystems is born**. Clustered filesystems also require file-locking mechanisms to ensure coherence of the filesystem structures (aka metadata).
+
+Shared-block-device clustered filesystems invariably require a level of host-clustering to achieve the tight-coupling required for both data-coherency and performance. These are often proprietary products (e.g. StorNext FS, Veritas VxFS) that include all the lock-management and inter-host comms software. In the diagram below, the key layers added are the Clustered FS and Lock manager.
+
+![image](images/Clustered%20Filesystems.drawio.png)
+
+Thus concludes this chapter on the evolution of block-storage (generic).
+
+In future editions, where we’ll:
+
+* explore the further evolution of the Storage Array
+
+* discover other forms of network storage where “the blocks stay home”,
+
+* and get all object-ive…
