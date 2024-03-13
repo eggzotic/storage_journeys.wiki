@@ -12,17 +12,17 @@ Major FC switch vendors include Brocade (since acquired by Broadcom), and Cisco 
 
 Major HBA vendors consist of:
 
-Emulex (since acquired by Avago, and subsequently Broadcom),
+* Emulex (since acquired by Avago, and subsequently Broadcom),
 
-QLogic (since acquired by Cavium, and subsequently Marvell Technology Group)
+* QLogic (since acquired by Cavium, and subsequently Marvell Technology Group)
 
 # FC SAN Topology
 
 Basic best-practise is a 2-independent-fabric, topology. This is similar to other types of SAN:
 
-except for the “independent” part - only the end-devices (targets, initiators) are connected to both fabrics.
+* except for the “independent” part - only the end-devices (targets, initiators) are connected to both fabrics.
 
-Switches within 1 fabric are completely unaware of the other fabric.
+* Switches within 1 fabric are completely unaware of the other fabric.
 
 ![image](images/FC%20Storage%20Topology.drawio.png)
 
