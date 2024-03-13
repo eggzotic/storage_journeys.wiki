@@ -8,6 +8,7 @@ A place for briefly(!?) describing typical scenarios, tools, and where they fit.
 * [Storage Array Value-Added Features](Storage-Array-Value-Added-Features)
 * [File vs Block - Network Storage Architectures](File-vs-Block---Network-Storage-Architectures)
 * [Object Storage](Object-Storage)
+* [High Availability](High-Availability)
 
 Upcoming episodes
 
