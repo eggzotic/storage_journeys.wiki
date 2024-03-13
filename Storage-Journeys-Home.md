@@ -9,6 +9,7 @@ A place for briefly(!?) describing typical scenarios, tools, and where they fit.
 * [File vs Block - Network Storage Architectures](File-vs-Block---Network-Storage-Architectures)
 * [Object Storage](Object-Storage)
 * [High Availability](High-Availability)
+* [FC Protocol for Block Storage](FC-Protocol)
 
 Upcoming episodes
 
