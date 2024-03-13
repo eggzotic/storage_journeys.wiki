@@ -4,6 +4,7 @@
 - [Multi-Initiator Network Block Storage](#multi-initiator-network-block-storage)
 - [High Availability Network Block Storage](#high-availability-network-block-storage)
 - [Multi Fabric HA Network Block Storage](#multi-fabric-ha-network-block-storage)
+- [Multi-pathed Block Storage](#multi-pathed-block-storage)
 
 # Introduction
 
@@ -101,3 +102,36 @@ This step adds redundancy to the SAN/Fabric layer. The precise topologies for th
 
 ![image](images/Multi_Fabric_HA_Storage.drawio.png)
 
+# Multi-pathed Block Storage
+
+As shown in the top-half of the above diagram, in order for the hosts to use the redundant SAN fabrics, they must have physical connections to all those storage networks. This creates multiple physical paths between each host and each of the network-block-devices presented to it from the HA Storage Array. 
+
+Note that *redundant storage fabrics are mostly passive* - they provide redundant paths, can help with path-status-sensing via topology notifications, and provide static path-control via forms of ACLs (e.g. zoning in FC) - but at the end of the day it is up to the initiator hosts and storage targets to identify intelligently, and select, the best path(s) for requests and responses to take. And so **initiator-host multipathing is born**.
+
+Note: The term “path” is used in all these contexts:
+
+* **physical paths** - in the diagram below there are 2 paths through the fabric to the network block device.
+
+    * note that if the fabrics were interconnected (e.g. as is typical with Ethernet, IB), then the number of paths could increase due to the cross-fabric paths that could become available (not-withstanding the use of ACLs to limit/prevent this)
+
+* **logical paths** - some block-storage protocols (e.g. iSCSI) support multiple sessions being established between the same initiator port and target port (aka portal) - this creates logical paths that will be a multiple of the number of physical paths. So:
+
+    * the number of logical connections should be = # sessions x # physical paths.
+
+* **device paths** - each network block device (e.g. LUN) from the same target or HA Array will be (or should be - but this is not always guaranteed, beware!) visible via every logical path (see above) present. So:
+
+    * the total number of device paths should be = # LUNs x # logical paths.
+
+The hosts therefore need to have support in their Operating System (OS) to understand:
+
+* how to identify which paths belong to the same block device on the target
+
+* how to sense the current state of each path (e.g. active, standby, failed, …)
+
+* which paths to send IO requests down, given that the upstream application knows nothing about all the complexity that is sitting just beneath the filesystems which store its data
+
+* how to handle path-failures, path-state-changes, and target-failures/session-reestablishment
+
+This functionality adds no new hardware to the diagram above, but it is instead achieved with new layers being added at the lowest level of the Linux Initiator host - so we’ll revisit the expanded form of that diagram and add the layers there:
+
+![image](images/Initiator%20Multipathed%20Block%20Storage.drawio.png)
