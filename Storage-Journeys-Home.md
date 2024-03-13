@@ -7,6 +7,7 @@ A place for briefly(!?) describing typical scenarios, tools, and where they fit.
 * [The Block Storage Journey](The-Block-Storage-Journey-(Generic))
 * [Storage Array Value-Added Features](Storage-Array-Value-Added-Features)
 * [File vs Block - Network Storage Architectures](File-vs-Block---Network-Storage-Architectures)
+* [Object Storage](Object-Storage)
 
 Upcoming episodes
 
