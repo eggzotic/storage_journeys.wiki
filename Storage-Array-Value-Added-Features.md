@@ -31,7 +31,7 @@ As these are “value-add” features, rather than core-functionality, many vend
 
 * [off-box data-protection](Off-box-Data-Replication)
 
-* volume snapshots and clones
+* [volume snapshots and clones](Volume-Snapshots-&-Clones)
 
 * Multi-tenancy
 
