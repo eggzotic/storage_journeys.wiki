@@ -1,6 +1,9 @@
 - [Introduction](#introduction)
 - [Local Block Storage](#local-block-storage)
 - [Network Block Storage](#network-block-storage)
+- [Multi-Initiator Network Block Storage](#multi-initiator-network-block-storage)
+- [High Availability Network Block Storage](#high-availability-network-block-storage)
+- [Multi Fabric HA Network Block Storage](#multi-fabric-ha-network-block-storage)
 
 # Introduction
 
@@ -24,7 +27,7 @@ _In the beginning_* there was local, in-host, block storage only. Every computer
 
 * This is the simplest possible stack and useful as a baseline / starting-point.
 
-![image](https://github.com/eggzotic/storage_journeys/assets/24584418/68adb544-5a64-4d58-839a-158068cad80b)
+![image](images/Local%20Storage%20Stack.drawio.png)
 
 \* = the beginning of Linux, at least. External and shared storage were already a thing, although they tended to require a full stack from a single vendor. Standards? Meh.
 
@@ -51,4 +54,50 @@ Extracting the block storage hardware away from the end-user application host, t
 * The filesystem layer is still owned by the initiator host. Only block-storage requests go out across the network
 
 ![image](images/Network%20Block%20Storage.drawio.png)
+
+# Multi-Initiator Network Block Storage
+
+With the storage target having been abstracted/extracted from the host, and a network/fabric being inserted between them, as seen in the previous section, we can leverage that to provide block storage devices to *mulitple initiator hosts concurrently*.
+
+And so the **Storage Area Network**, or **SAN, is born**.
+
+![image](images/SAN%20basic.drawio.png)
+
+# High Availability Network Block Storage
+
+In the previous section we’ve consolidated the physical storage of multiple initiator hosts into the Storage Controller (Target) and gained efficiency as a result of the fan-in. This creates a new risk: the target has become a single-point-of-failure (SPOF) to many hosts. The response from Storage vendors to this was the category now known as the **Highly Available Storage Array**.
+
+They added High Availability (HA) into their products - which are then typically referred to as an “Array”, “Cluster” or with slightly more specific terms such as “HA Pair”. The internal implementations can be highly proprietary, and vary in terms of the hardware and inter-node comms, granularity of control and per-node component-redundancy vs node-level redundancy. However, in most cases HA is not transparent - the initiator hosts are aware of the multiple nodes/controllers/targets that make up an HA block storage array and/or are aware-of/impacted-by the (hopefully brief!) time taken to pass control between the nodes.
+
+On the one hand, the preference is to stay with the intent of this page - to remain generic and keep away from specific implementations:
+
+* However the diagram would then be overly simplistic (a representative black-box) that would likely frustrate the reader with it’s lack of clarity as to how HA is achieved.
+
+* Instead, the diagram below depicts the most basic form of storage target HA - the Active/Passive HA Pair.
+
+    * in this form, 1 node is owning & serving all the storage until such time as it either fails or is administratively forced to failover and the passive node takes on the Active node role.
+
+    * The passive node is not serving any IO - however the initiator hosts are aware of it and that it is presenting “standby” paths to the storage.
+
+    * Some (vendor-specific) inter-node comms deals with ensuring synchronised metadata and configuration.
+
+    * The depiction below is a “shared-everything” or “shared mostly” architecture where the same physical storage can be passed between the nodes for control of reading & (most importantly!) writing. There exist alternatives termed “shared nothing” where nodes own their own physical storage and the array/cluster performs some type of replication or erasure coding that spans nodes.
+
+![image](images/HA%20network%20block%20storage.drawio.png)
+
+# Multi Fabric HA Network Block Storage
+
+So far the storage network (aka storage fabric) has been largely glossed over and depicted by that amorphous orange blob (albeit with a gradient - gotta love the gradient…?). It is comprised of hardware (e.g. FC/Ethernet/IB switches, cables) and software (from said switch-vendors) and thus is another failure domain. The standard solution to this is **Redundant Storage Fabrics**.
+
+This step adds redundancy to the SAN/Fabric layer. The precise topologies for these differ slightly depending on the media and, sometimes, the scale:
+
+* with Fibre Channel (FC) it is typical for each initiator host to be connected to at least 2 distinct fabrics - the fabrics themselves never inter-connect. Note that this does not preclude the use of Inter-Switch-Links (ISL) - each fabric can be comprised of multiple switches. The point is that boundaries will be established such that 2 (at minimum) independent, non-intersecting, fabrics will be present and providing SAN connectivity to production hosts.
+
+* with Ethernet, the switches comprisng the storage fabric layer are usually all inter-connected so that while there are multiple redundant paths thru the fabric, at the end of the day it forms a single large fabric.
+
+    * due to the huge scale possible with Ethernet, and the sophisticated protocols available over it, there are many topologies possible including meshed, spine-and-leaf, …
+
+* For the sake of highlighting the SAN redundancy, the following diagram shows the fabrics as separate (to emphasise that there are more than 1), but some implementations may in fact involve interconnecting them (see above). 
+
+![image](images/Multi_Fabric_HA_Storage.drawio.png)
 
