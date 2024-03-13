@@ -29,7 +29,7 @@ Stepping outside the “block storage box”, let’s look at other features tha
 
 As these are “value-add” features, rather than core-functionality, many vendors will license these separately (or in “bundles”) - allowing customers to select the feature-set they need, and pay according to what they actually use.
 
-* off-box data-protection
+* [off-box data-protection](Off-box-Data-Replication)
 
 * volume snapshots and clones
 
